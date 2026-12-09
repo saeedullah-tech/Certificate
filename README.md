@@ -59,8 +59,10 @@ Each certificate is available in both **image preview** and **PDF** format.
 
 📄 [Download PDF](https://github.com/saeedullah-tech/saeedullah-tech/blob/b4e8564db1f656f20f2a1626a9355f2a30c36839/WordPress%20designer%20certificate.pdf)
 ---
-### Power BI Business Intelligence
-📄 [Download PDF](https://github.com/saeedullah-tech/Certificate/blob/7ca243339a73e87cd906d832fdc936e226e62b8a/PowerBI_Internship_Certificate.pdf)
+### Power BI Business Intelligence Internship
+![Certificate](https://github.com/saeedullah-tech/saeedullah-tech/blob/ab348a923cd4b81fba0c8d16ceab4106560518e3/Business_Inteligence.png)
+
+📄 [Download PDF](https://github.com/saeedullah-tech/saeedullah-tech/blob/ab348a923cd4b81fba0c8d16ceab4106560518e3/PowerBI_Internship_Certificate.pdf)
 ---
 
 ### Soft Skill
